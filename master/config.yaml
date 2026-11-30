@@ -26,23 +26,16 @@ tts:
   # Path to save the TTS output audio file
   tts_output_file: "./tts_audio.wav"
 
-# Cloud Server Infos
-model:
-  # Model name for the cloud server
-  model_select: "/workspace/model/BAAI/RoboBrain2.0-7B"
-  # Number of retries for planning
-  model_retry_planning: 5
-  model_dict:
-    # Model name for the cloud server
-    cloud_model: "/workspace/model/BAAI/RoboBrain2.0-7B"
-    # Deploy for the cloud server
-    cloud_type: "default"
-    # API key for the cloud server
-    cloud_api_key: "EMPTY"
-    # URL of the cloud server
-    cloud_server: "http://localhost:4567/v1/"
-    # Maximum number of chat messages to keep in memory
-    max_chat_message: 50
+# Cloud Server Infos 
+# model:
+#   model_select: "/share/project/fengli/model/RoboBrain2.0-7B"
+#   model_retry_planning: 5
+#   model_dict:
+#     cloud_model: "/share/project/fengli/model/RoboBrain2.0-7B"
+#     cloud_type: "default"
+#     cloud_api_key: "EMPTY"
+#     cloud_server: "http://192.168.40.141:4567/v1/"
+#     max_chat_message: 50
 
 # Collaborator Parameters
 collaborator:

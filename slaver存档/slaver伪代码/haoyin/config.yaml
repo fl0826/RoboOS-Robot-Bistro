@@ -1,0 +1,23 @@
+# 咖啡机器人 HTTP 服务配置文件（部署到真机上位机）
+
+# HTTP 服务监听配置
+server:
+  host: "0.0.0.0"
+  port: 8003
+
+# hooloo 开放平台配置
+# hooloo 是咖啡机云端与 IoT 项目，CreateOrder 接口会创建订单并同步到 brain 库，写入制作队列
+hooloo:
+  base_url: "http://openapi.ihaoin.com" # hooloo brain 服务地址
+  api_key: "6s2YbJ3X052Tl999" # 开放平台 API Key（测试环境）
+  api_secret: "18750BFAFDE7ABCD" # 开放平台 API Secret
+  # 下单固定参数，与 CreateOrderRequest 结构对应
+  shop_token: "PCSPNCXA"
+  goods:
+    - sku_id: "5cb1d056462fe5ad3353a30fbcaf1501"
+      num: 1
+
+# 轮询 hooloo 订单状态
+poll:
+  interval: 3 # 轮询间隔（秒）
+  max_wait: 180 # 最大等待时间（秒），3 分钟

@@ -1,0 +1,27 @@
+# 咖啡机器人 HTTP 服务配置文件（部署到真机上位机）
+
+# HTTP 服务监听配置
+server:
+  host: "0.0.0.0"
+  port: 8003
+
+# hooloo 云端咖啡机开放平台配置
+hooloo:
+  base_url: "http://openapi.ihaoin.com" # hooloo 云端服务地址（公网）
+  api_key: "6s2YbJ3X052Tl999" # API Key
+  api_secret: "18750BFAFDE7ABCD" # API Secret
+  shop_token: "PCSPNCXA" # 店铺 token
+
+  # 咖啡类型映射：RoboOS 传入的编号 -> hooloo 的 sku_id
+  coffee_types:
+    "1": # 美式咖啡
+      sku_id: "5cb1d056462fe5ad3353a30fbcaf1501"
+      name: "美式咖啡"
+    "2": # 拿铁咖啡
+      sku_id: "f37ad5121c12099e8128f0bc90760d63"
+      name: "拿铁咖啡"
+
+# 轮询配置
+poll:
+  interval: 3 # 轮询间隔（秒）
+  max_wait: 180 # 最大等待时间（秒）

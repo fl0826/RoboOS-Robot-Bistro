@@ -1,27 +1,57 @@
+# 餐吧场景配置
+# 7个机器人 + 7个点位 (A-G)
+
 scene:
-  - name: kitchenTable
-    type: table
-    contains:
-      - apple
-      - pear
-      - banana
-      - knife
+  # 机器人工作点位
+  - name: 点位A
+    type: initial_point
+    description: 乐聚配送机器人初始点/复位点
+    robot: leju_delivery
 
-  - name: customTable
-    type: table
+  - name: 点位B
+    type: pickup_point
+    description: 千寻1糖葫芦取餐点
+    robot: qianxun_1
     contains:
-      - basket
-      - plate
-      - cup
+      - 糖葫芦
 
-  - name: servingTable
-    type: table
+  - name: 点位C
+    type: pickup_point
+    description: 千寻2糖葫芦取餐点（预留）
+    robot: qianxun_2
     contains:
-      - bowl
-      - fork
-      - spoon
+      - 糖葫芦
 
-  - name: basket
-    type: container
+  - name: 点位D
+    type: pickup_point
+    description: 乐博果茶取餐点
+    robot: lebo_bartender
     contains:
-      - egg
+      - 果茶
+
+  - name: 点位E
+    type: pickup_point
+    description: 银河1餐品取餐点
+    robot: yinhe1_food
+    contains:
+      - 糖火烧
+      - 奶皮子酥
+
+  - name: 点位F
+    type: pickup_point
+    description: 银河2咖啡放置点（好饮制作完后，银河2抓取放到此处）
+    robot: yinhe2_coffee
+    contains:
+      - 咖啡
+
+  - name: 咖啡吧台
+    type: service_counter
+    description: 好饮咖啡机器人工作区
+    robot: haoyin_coffee
+    contains:
+      - 美式咖啡
+      - 拿铁
+
+  - name: 点位G
+    type: delivery_point
+    description: 最终配送点（顾客取餐）

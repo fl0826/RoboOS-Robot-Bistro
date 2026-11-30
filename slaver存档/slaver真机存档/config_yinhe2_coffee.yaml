@@ -1,0 +1,10 @@
+robot:
+  name: yinhe2_coffee
+  call_type: local
+  path: yinhe2_coffee
+
+collaborator:
+  type: redis
+  host: localhost
+  port: 6379
+  db: 0

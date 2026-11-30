@@ -1,0 +1,34 @@
+# 机器人5配置: 乐聚配送机器人
+
+tool:
+  support_tool_calls: false
+  matching:
+    max_tools: 1
+    min_similarity: 0.1
+
+model:
+  model_select: "/share/project/fengli/model/RoboBrain2.0-7B"
+  model_retry_planning: 5
+  model_dict:
+    cloud_model: "/share/project/fengli/model/RoboBrain2.0-7B"
+    cloud_type: "default"
+    cloud_api_key: "EMPTY"
+    cloud_server: "http://172.168.2.23:4567/v1/"
+    max_chat_message: 50
+
+collaborator:
+  host: "127.0.0.1"
+  port: 6379
+  db: 0
+  clear: false
+  password: ""
+
+camera:
+  image_path: "images/"
+
+robot:
+  call_type: local
+  path: "leju_delivery" # skill.py 所在目录
+  name: "leju_delivery" # 机器人名称（必须与meal_combos.py中的robot名称一致）
+
+profiling: true

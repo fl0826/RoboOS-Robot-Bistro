@@ -1,0 +1,10 @@
+robot:
+  name: yinhe1_food
+  call_type: local
+  path: yinhe1_food
+
+collaborator:
+  type: redis
+  host: localhost
+  port: 6379
+  db: 0
